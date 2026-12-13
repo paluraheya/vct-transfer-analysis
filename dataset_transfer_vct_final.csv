@@ -1,0 +1,137 @@
+player_id,player_name,transfer_date,tim_asal,tim_tujuan,maps_sebelum,rating_sebelum,acs_sebelum,kast_sebelum,hs_pct_sebelum,fk_fd_ratio_sebelum,clutch_per_map_sebelum,tren_rating_per_bulan,role_utama_sebelum,jumlah_agent_sebelum,region_asal,region_tujuan,lintas_region,wr_tim_asal,wr_tim_tujuan,selisih_wr_tim,tim_tujuan_baru_vct,is_offseason,via_free_agent,jeda_free_agent_hari,jumlah_transfer_sebelum,patch_major,jumlah_patch_90h_sebelum,agent_utama_kena_patch_180h,maps_sesudah,rating_sesudah,delta_rating,delta_acs,delta_kd,label_performa,label_tertil
+17049,Hermes,2026-08-04,KIWOOM DRX,ONSIDE GAMING,18,0.831,169.6,69.1,27.2,0.84,0.222,-0.035,Duelist,5,Pacific,Pacific,0,0.517,,,1,0,1,48.0,5,13,6,4,11,0.971,0.14,6.5,0.09,naik,naik
+619,C0M,2026-07-19,Evil Geniuses,FURIA,20,0.854,159.2,67.7,22.8,0.71,0.3,-0.045,Initiator,3,Americas,Americas,0,0.294,0.389,0.095,0,0,1,13.0,2,13,6,2,23,0.801,-0.053,-6.4,-0.01,turun,turun
+39697,cb,2026-07-04,EDward Gaming,Nova Esports,21,0.917,192.6,65.1,25.8,0.71,0.292,-0.193,Duelist,3,China,China,0,0.618,0.154,-0.464,0,0,1,2.0,2,13,6,3,13,1.051,0.134,12.0,0.14,naik,naik
+8286,GLYPH,2026-06-30,Gentle Mates,ENVY,42,0.95,172.1,73.8,23.5,1.11,0.405,0.008,Controller,3,EMEA,Americas,1,0.429,0.4,-0.029,0,0,1,22.0,9,13,6,1,21,0.913,-0.037,-0.2,0.01,stabil,stabil
+7849,SiuFatBB,2026-06-26,Wolves Esports,TYLOO,34,0.879,151.3,67.9,31.2,0.53,0.5,0.007,Initiator,5,China,China,0,0.2,0.542,0.342,0,0,0,0.0,3,13,7,2,28,0.991,0.112,7.8,0.16,naik,naik
+8673,heat,2026-06-26,FURIA,KRÜ Esports,11,0.862,185.1,63.5,30.8,0.8,0.273,0.048,Controller,3,Americas,Americas,0,0.389,0.375,-0.014,0,0,1,290.0,2,13,7,3,24,1.066,0.204,10.6,0.4,naik,naik
+12365,coconut,2026-06-25,JD Gaming,FunPlus Phoenix,32,0.962,170.6,68.5,30.8,0.8,0.308,0.029,Initiator,4,China,China,0,0.4,0.357,-0.043,0,0,1,1.0,3,13,7,2,12,1.107,0.145,17.4,0.12,naik,naik
+54487,Xlele,2026-06-25,Trace Esports,FunPlus Phoenix,17,0.979,210.7,72.8,33.8,0.95,0.105,-0.585,Duelist,5,China,China,0,0.421,0.357,-0.064,0,0,1,2.0,2,13,7,1,12,0.963,-0.016,-18.3,-0.1,stabil,stabil
+7857,BerLIN,2026-06-24,FunPlus Phoenix,JD Gaming,28,0.904,164.9,71.8,29.9,0.54,0.286,-0.021,Controller,8,China,China,0,0.357,0.4,0.043,0,0,0,0.0,3,13,7,2,30,0.934,0.03,13.5,0.06,stabil,stabil
+4181,Cloud,2026-06-17,GIANTX,FNATIC,68,0.947,186.4,71.5,29.2,1.0,0.221,-0.011,Initiator,5,EMEA,EMEA,0,0.5,0.667,0.167,0,0,1,1.0,1,12,6,1,18,1.035,0.088,0.0,0.07,naik,naik
+309,paTiTek,2026-06-10,Team Liquid,Enterprise Esports,34,0.968,180.9,74.7,27.6,1.03,0.471,-0.014,Initiator,7,EMEA,EMEA,0,0.645,,,1,0,1,223.0,3,12,7,1,15,0.894,-0.074,-14.4,-0.1,turun,turun
+11600,Foxy9,2026-05-13,Gen.G,VARREL,29,0.94,180.6,72.0,33.8,1.11,0.379,-0.024,Sentinel,6,Pacific,Pacific,0,0.4,0.0,-0.4,0,0,1,20.0,1,12,7,1,20,1.129,0.189,55.5,0.19,naik,naik
+4521,UNFAKE,2026-04-15,Team Vitality,Joblife,28,0.891,167.6,70.9,37.1,0.86,0.286,-0.015,Initiator,5,EMEA,EMEA,0,0.412,,,1,0,1,39.0,3,12,7,1,13,0.88,-0.011,-6.3,0.03,stabil,stabil
+5568,sociablEE,2026-04-01,Natus Vincere,FUT Esports,12,0.86,171.7,68.0,24.9,0.46,0.0,-0.71,Initiator,3,EMEA,EMEA,0,0.524,0.333,-0.191,0,0,0,0.0,3,12,7,3,71,0.965,0.105,11.8,0.07,naik,naik
+4881,Spitfires,2026-03-25,All Gamers,Titan Esports Club,18,0.998,226.3,68.6,28.9,1.07,0.238,-0.143,Duelist,4,China,China,0,0.5,0.286,-0.214,0,0,0,0.0,2,12,6,1,27,0.891,-0.107,-30.2,-0.22,turun,turun
+5011,Abo,2026-03-24,Titan Esports Club,Trace Esports,31,0.979,195.4,68.7,36.3,1.05,0.056,-0.009,Sentinel,9,China,China,0,0.286,0.5,0.214,0,0,0,0.0,1,12,6,1,17,0.942,-0.037,-17.8,-0.08,stabil,stabil
+3028,Life,2026-03-23,FunPlus Phoenix,Dragon Ranger Gaming,22,0.928,194.8,65.5,30.8,0.81,0.071,-0.015,Duelist,5,China,China,0,0.25,0.455,0.205,0,0,0,0.0,1,12,6,1,50,0.895,-0.033,13.3,0.1,stabil,stabil
+43007,qiutiaN,2026-03-22,Wolves Esports,Nova Esports,11,0.969,191.0,70.2,24.9,1.21,0.143,0.002,Sentinel,6,China,China,0,0.44,0.231,-0.209,0,0,0,0.0,1,12,6,0,23,0.895,-0.074,-20.1,-0.06,turun,turun
+36245,N4RRATE,2026-03-17,Sentinels,Karmine Corp,70,1.062,210.4,75.3,24.4,1.13,0.257,-0.028,Initiator,11,Americas,EMEA,1,0.607,0.375,-0.232,0,0,1,6.0,3,12,6,1,42,1.105,0.043,8.5,0.12,stabil,naik
+4581,JonahP,2026-03-06,G2 Esports,Sentinels,73,0.989,179.3,75.2,21.4,0.88,0.397,0.02,Initiator,7,Americas,Americas,0,0.75,0.607,-0.143,0,0,1,1.0,1,12,5,1,32,0.904,-0.085,-3.5,-0.07,turun,turun
+573,cNed,2026-01-20,FUT Esports,PCIFIC Esports,12,1.053,215.8,67.6,34.8,1.07,0.333,-0.372,Controller,2,EMEA,EMEA,0,0.471,,,1,0,1,81.0,1,12,5,1,20,0.817,-0.236,-41.6,-0.21,turun,turun
+2173,MAGNUM,2026-01-14,BBL Esports,Enterprise Esports,45,1.017,197.3,71.5,28.1,0.8,0.326,-0.012,Sentinel,7,EMEA,EMEA,0,0.591,,,1,0,1,65.0,3,12,4,2,15,1.053,0.036,5.5,0.09,stabil,naik
+1129,Rossy,2026-01-09,LEVIATÁN,ENVY,11,0.867,174.6,70.6,29.3,0.57,0.273,-0.106,Initiator,4,Americas,Americas,0,0.375,0.571,0.196,0,0,1,149.0,5,12,5,2,46,1.029,0.162,12.7,0.14,naik,naik
+2462,keznit,2026-01-09,KRÜ Esports,ENVY,45,1.104,230.6,71.8,23.7,1.23,0.289,0.006,Duelist,7,Americas,Americas,0,0.5,0.571,0.071,0,0,1,72.0,1,12,5,0,46,0.9,-0.204,-24.8,-0.19,turun,turun
+3127,MONSTEERR,2026-01-09,Movistar KOI,Eintracht Frankfurt,14,0.968,196.4,67.3,29.1,1.0,0.571,-0.021,Controller,4,EMEA,EMEA,0,0.167,,,1,0,1,125.0,2,12,5,1,12,1.053,0.085,12.6,0.13,naik,naik
+1428,sheydos,2026-01-07,Movistar KOI,Karmine Corp,17,0.881,164.1,66.7,29.1,0.9,0.471,0.051,Initiator,6,EMEA,EMEA,0,0.167,0.4,0.233,0,0,1,105.0,0,12,5,2,11,0.875,-0.006,-7.2,-0.03,stabil,stabil
+12365,coconut,2026-01-07,Xi Lai Gaming,JD Gaming,42,0.932,171.1,74.4,30.0,0.67,0.191,-0.043,Controller,8,China,China,0,0.63,0.231,-0.399,0,0,0,0.0,2,12,5,1,32,0.962,0.03,-0.5,-0.04,stabil,stabil
+16215,dos9,2026-01-07,BOOM Esports,Karmine Corp,33,1.11,203.8,75.6,27.8,1.16,0.667,-0.009,Controller,5,Pacific,EMEA,1,0.357,0.4,0.043,0,0,1,80.0,3,12,5,1,53,1.038,-0.072,-18.8,-0.04,turun,turun
+4874,BerserX,2025-12-24,BOOM Esports,Team Secret,33,1.014,195.2,71.5,25.0,1.17,0.545,-0.036,Sentinel,5,Pacific,Pacific,0,0.357,0.167,-0.19,0,1,0,0.0,0,11,6,1,19,0.916,-0.098,-16.1,-0.16,turun,turun
+1818,tex,2025-12-18,LEVIATÁN,MIBR,40,0.904,176.4,69.7,34.6,0.89,0.4,-0.031,Sentinel,6,Americas,Americas,0,0.375,0.536,0.161,0,1,1,57.0,2,11,6,2,56,0.856,-0.048,-10.1,-0.06,stabil,stabil
+4004,zekken,2025-12-18,Sentinels,MIBR,84,1.089,231.5,72.4,25.8,1.06,0.274,0.003,Duelist,6,Americas,Americas,0,0.613,0.536,-0.077,0,1,1,47.0,0,11,6,1,56,1.035,-0.054,-17.0,-0.12,turun,turun
+7603,Mazino,2025-12-18,KRÜ Esports,MIBR,45,0.973,196.5,72.9,25.6,0.84,0.289,0.0,Initiator,9,Americas,Americas,0,0.5,0.536,0.036,0,1,1,26.0,1,11,6,1,56,0.956,-0.017,-7.8,-0.04,stabil,stabil
+8504,invy,2025-12-16,Team Secret,Paper Rex,32,1.072,211.8,71.8,30.7,1.25,0.219,-0.001,Initiator,11,Pacific,Pacific,0,0.167,0.697,0.53,0,1,1,1.0,0,11,6,1,110,1.07,-0.002,-16.9,0.01,stabil,stabil
+13744,PatMen,2025-12-15,Paper Rex,Global Esports,71,0.958,179.7,72.5,31.2,0.78,0.352,-0.036,Initiator,6,Pacific,Pacific,0,0.697,0.231,-0.466,0,1,0,0.0,3,11,6,1,82,1.075,0.117,43.1,0.15,naik,naik
+727,saadhak,2025-12-13,Karmine Corp,KRÜ Esports,41,0.898,175.4,71.9,28.6,0.73,0.381,-0.018,Initiator,7,EMEA,Americas,1,0.4,0.5,0.1,0,1,1,26.0,1,11,7,1,40,0.933,0.035,4.0,0.06,stabil,naik
+8447,Less,2025-12-13,Team Vitality,KRÜ Esports,49,1.046,197.3,71.0,31.6,0.76,0.571,0.006,Controller,5,EMEA,Americas,1,0.5,0.5,0.0,0,1,1,28.0,1,11,7,1,40,1.095,0.049,17.6,0.09,stabil,naik
+11921,silentzz,2025-12-13,2Game Esports,KRÜ Esports,28,0.9,193.1,66.6,37.5,1.07,0.179,0.047,Duelist,8,Americas,Americas,0,0.167,0.5,0.333,0,1,1,53.0,1,11,7,2,16,0.879,-0.021,-22.3,-0.06,stabil,stabil
+1885,purp0,2025-12-12,GIANTX,Team Liquid,19,0.914,192.2,68.8,37.3,0.84,0.158,-0.03,Duelist,7,EMEA,EMEA,0,0.458,0.647,0.189,0,1,0,0.0,2,11,7,1,72,0.955,0.041,-13.2,0.12,stabil,naik
+18350,MiniBoo,2025-12-12,Team Heretics,Team Liquid,64,0.992,218.5,68.1,32.8,1.24,0.234,-0.017,Duelist,6,EMEA,EMEA,0,0.63,0.647,0.017,0,1,1,64.0,1,11,7,1,45,1.023,0.031,1.2,0.02,stabil,stabil
+13784,Killua,2025-12-08,TALON,FULL SENSE,43,1.003,194.1,72.3,38.1,1.12,0.349,-0.002,Initiator,8,Pacific,Pacific,0,0.524,0.55,0.026,0,1,0,0.0,3,11,7,2,62,1.02,0.017,-0.2,-0.02,stabil,stabil
+13788,JitBoyS,2025-12-08,TALON,FULL SENSE,54,0.976,186.6,71.5,37.8,0.85,0.278,-0.005,Sentinel,9,Pacific,Pacific,0,0.524,0.55,0.026,0,1,0,0.0,0,11,7,2,62,0.911,-0.065,10.5,-0.02,turun,turun
+25255,primmie,2025-12-08,TALON,FULL SENSE,54,1.13,225.2,72.9,38.0,1.09,0.352,-0.009,Duelist,9,Pacific,Pacific,0,0.524,0.55,0.026,0,1,0,0.0,1,11,7,1,62,1.198,0.068,25.7,0.09,naik,naik
+42901,thyy,2025-12-08,TALON,FULL SENSE,43,0.99,201.4,72.6,32.3,1.28,0.279,0.018,Controller,8,Pacific,Pacific,0,0.524,0.55,0.026,0,1,0,0.0,2,11,7,1,12,0.791,-0.199,-32.3,-0.22,turun,turun
+4544,Filu,2025-12-03,Movistar KOI,Natus Vincere,31,0.889,207.9,65.7,28.3,0.98,0.161,-0.017,Duelist,9,EMEA,EMEA,0,0.167,0.474,0.307,0,1,1,88.0,3,11,7,1,25,0.921,0.032,-15.5,0.05,stabil,naik
+5568,sociablEE,2025-12-03,BBL Esports,Natus Vincere,56,1.036,209.4,70.2,27.8,1.18,0.491,-0.029,Initiator,9,EMEA,EMEA,0,0.591,0.474,-0.117,0,1,1,1.0,2,11,7,1,12,0.86,-0.176,-37.7,-0.23,turun,turun
+1475,kamyk,2025-12-02,Gentle Mates,Joblife,27,0.986,199.1,72.3,33.9,0.83,0.296,-0.006,Initiator,6,EMEA,EMEA,0,0.214,,,1,1,1,39.0,4,11,7,1,13,1.088,0.102,-0.4,0.06,naik,naik
+796,eeiu,2025-12-01,100 Thieves,FURIA,45,1.076,193.2,75.3,32.9,0.91,0.422,-0.007,Initiator,3,Americas,Americas,0,0.474,0.077,-0.397,0,1,1,31.0,1,11,7,2,40,1.039,-0.037,-1.4,-0.03,stabil,stabil
+3722,koalanoob,2025-12-01,Natus Vincere,FURIA,26,0.966,208.1,68.1,22.2,1.26,0.231,0.026,Duelist,6,EMEA,Americas,1,0.474,0.077,-0.397,0,1,1,31.0,1,11,7,1,63,0.904,-0.062,-7.6,-0.05,turun,turun
+5957,artzin,2025-12-01,MIBR,FURIA,70,0.835,185.3,68.8,23.2,0.71,0.2,0.016,Initiator,10,Americas,Americas,0,0.536,0.077,-0.459,0,1,1,35.0,1,11,7,1,63,0.974,0.139,6.1,0.15,naik,naik
+21610,runneR,2025-11-30,GIANTX,Joblife,18,0.879,172.3,70.3,24.4,0.5,0.667,-0.009,Initiator,7,EMEA,EMEA,0,0.458,,,1,1,0,0.0,2,11,7,1,13,1.092,0.213,43.9,0.25,naik,naik
+2489,Munchkin,2025-11-28,Gen.G,T1,64,1.027,201.8,73.6,24.3,1.08,0.172,-0.022,Controller,6,Pacific,Pacific,0,0.6,0.562,-0.038,0,1,1,38.0,2,11,7,1,84,0.981,-0.046,-20.0,-0.07,stabil,stabil
+37489,Lysoar,2025-11-25,Wolves Esports,Xi Lai Gaming,42,0.971,190.2,71.4,29.0,1.27,0.259,-0.05,Sentinel,6,China,China,0,0.435,0.63,0.195,0,1,0,0.0,2,11,7,1,83,1.02,0.049,6.5,0.12,stabil,naik
+5554,PROFEK,2025-11-23,BBL Esports,Team Vitality,56,1.049,200.2,71.5,27.4,1.1,0.404,-0.005,Controller,5,EMEA,EMEA,0,0.591,0.5,-0.091,0,1,1,1.0,3,11,7,1,92,0.982,-0.067,-23.1,-0.08,turun,turun
+9780,Jamppi,2025-11-23,BBL Esports,Team Vitality,56,0.993,184.8,72.9,27.1,0.73,0.386,0.001,Initiator,6,EMEA,EMEA,0,0.591,0.5,-0.091,0,1,1,1.0,1,11,7,1,92,0.981,-0.012,13.0,0.06,stabil,stabil
+39697,cb,2025-11-22,Nova Esports,EDward Gaming,22,0.921,201.7,68.7,26.9,0.83,0.079,0.014,Initiator,10,China,China,0,0.375,0.613,0.238,0,1,1,13.0,1,11,7,1,21,0.917,-0.004,-9.1,-0.03,stabil,stabil
+619,C0M,2025-11-21,LEVIATÁN,Evil Geniuses,40,0.948,174.9,73.2,26.5,0.94,0.45,0.002,Initiator,4,Americas,Americas,0,0.375,0.471,0.096,0,1,1,30.0,1,11,7,2,20,0.854,-0.094,-15.7,-0.15,turun,turun
+8373,Okeanos,2025-11-21,LEVIATÁN,Evil Geniuses,22,1.014,200.8,75.2,35.1,1.02,0.227,0.169,Controller,6,Americas,Americas,0,0.375,0.471,0.096,0,1,1,30.0,5,11,7,1,20,0.863,-0.151,-26.0,-0.17,turun,turun
+10307,marteen,2025-11-20,Karmine Corp,Gentle Mates,41,1.096,224.1,71.6,33.0,1.05,0.31,0.005,Duelist,5,EMEA,EMEA,0,0.4,0.214,-0.186,0,1,1,3.0,1,11,7,1,59,1.222,0.126,21.7,0.13,naik,naik
+11494,keiko,2025-11-12,Team Liquid,NRG,92,1.166,221.8,75.1,39.2,1.42,0.366,-0.014,Controller,9,EMEA,Americas,1,0.647,0.64,-0.007,0,1,1,1.0,2,11,8,1,99,1.114,-0.052,-10.7,-0.07,turun,turun
+10821,deLb,2025-11-11,All Gamers,Trace Esports,23,0.839,183.5,70.0,35.2,0.77,0.132,0.042,Sentinel,11,China,China,0,0.267,0.526,0.259,0,1,0,0.0,2,11,8,1,49,1.095,0.256,26.9,0.17,naik,naik
+36415,Viva,2025-11-10,Xi Lai Gaming,Trace Esports,42,1.007,172.7,73.9,28.2,0.85,0.324,-0.015,Initiator,9,China,China,0,0.63,0.526,-0.104,0,1,0,0.0,3,11,7,2,27,0.873,-0.134,-6.6,-0.18,turun,turun
+12928,Veqaj,2025-11-09,Gentle Mates,FNATIC,14,0.936,195.6,70.6,27.4,0.67,0.286,-0.247,Initiator,2,EMEA,EMEA,0,0.214,0.706,0.492,0,1,1,16.0,5,11,7,2,27,1.117,0.181,25.0,0.15,naik,naik
+3880,bang,2025-11-07,Sentinels,100 Thieves,84,1.037,193.2,74.5,33.4,1.03,0.31,-0.007,Controller,4,Americas,Americas,0,0.613,0.474,-0.139,0,1,1,16.0,1,11,7,1,80,1.091,0.054,-4.1,0.04,naik,naik
+6022,yosemite,2025-11-07,FunPlus Phoenix,Wolves Esports,18,1.047,212.5,70.6,29.8,1.48,0.118,-0.011,Controller,6,China,China,0,0.429,0.435,0.006,0,1,0,0.0,3,11,7,1,39,1.043,-0.004,-7.4,-0.11,stabil,stabil
+11218,Yuicaw,2025-11-07,Wolves Esports,JD Gaming,42,0.912,181.7,67.3,31.4,0.82,0.278,-0.095,Sentinel,12,China,China,0,0.435,0.231,-0.204,0,1,0,0.0,3,11,7,2,62,0.984,0.072,13.8,0.04,naik,naik
+5395,cortezia,2025-11-01,MIBR,Sentinels,70,0.962,192.6,69.8,35.2,1.1,0.257,0.028,Sentinel,5,Americas,Americas,0,0.536,0.613,0.077,0,1,0,0.0,3,11,7,2,40,1.031,0.069,5.8,0.02,naik,naik
+729,Zellsis,2025-10-30,Sentinels,Cloud9,84,0.948,180.7,70.6,22.8,0.8,0.298,-0.001,Sentinel,8,Americas,Americas,0,0.613,0.474,-0.139,0,1,1,2.0,0,11,7,2,48,0.813,-0.135,-20.6,-0.16,turun,turun
+7716,penny,2025-10-30,Apeks,Cloud9,14,0.965,200.9,67.1,20.5,0.85,0.286,-0.193,Duelist,4,EMEA,Americas,1,0.0,0.474,0.474,0,1,1,16.0,2,11,7,0,23,0.924,-0.041,-10.6,-0.03,stabil,stabil
+4056,Sylvan,2025-10-28,T1,Team Secret,46,0.965,181.5,74.5,26.4,0.82,0.37,-0.041,Controller,4,Pacific,Pacific,0,0.562,0.167,-0.395,0,1,1,20.0,3,11,7,1,36,0.979,0.014,7.0,0.05,stabil,stabil
+458,Chronicle,2025-10-25,FNATIC,Team Vitality,93,1.071,204.3,72.0,26.0,1.1,0.247,-0.0,Controller,9,EMEA,EMEA,0,0.706,0.5,-0.206,0,1,0,0.0,0,11,7,1,92,1.071,0.0,6.9,0.02,stabil,stabil
+40591,ComeBack,2025-10-24,Gentle Mates,Team Heretics,14,0.983,219.6,67.7,34.5,0.91,0.214,-0.014,Duelist,3,EMEA,EMEA,0,0.214,0.63,0.416,0,1,0,0.0,3,11,7,3,24,0.951,-0.032,-12.4,-0.08,stabil,stabil
+2408,tuyz,2025-07-14,LOUD,FURIA,23,0.852,155.9,68.9,31.6,0.84,0.565,0.028,Sentinel,8,Americas,Americas,0,0.3,0.125,-0.175,0,0,1,50.0,0,11,5,0,11,0.679,-0.173,-20.2,-0.21,turun,turun
+2168,trexx,2025-07-12,Team Vitality,Team Liquid,45,1.133,210.8,73.2,20.2,1.08,0.422,-0.019,Initiator,4,EMEA,EMEA,0,0.545,0.609,0.064,0,0,0,0.0,1,11,6,0,29,1.049,-0.084,-17.7,-0.11,turun,turun
+488,Rb,2025-06-17,Titan Esports Club,Nongshim RedForce,14,1.089,207.0,72.4,29.2,0.91,0.314,0.009,Initiator,10,China,Pacific,1,0.357,0.545,0.188,0,0,0,0.0,1,10,6,3,58,0.982,-0.107,-32.7,-0.03,turun,turun
+5893,RobbieBk,2025-06-07,Gentle Mates,LOUD,10,0.914,154.3,70.8,28.4,1.08,0.1,-0.288,Initiator,3,EMEA,Americas,1,0.286,0.286,0.0,0,0,1,24.0,3,10,6,0,13,0.782,-0.132,-5.3,-0.04,turun,turun
+662,pryze,2025-05-15,FURIA,2Game Esports,12,0.858,168.3,65.5,27.8,0.44,0.75,0.009,Initiator,3,Americas,Americas,0,0.308,0.143,-0.165,0,0,0,0.0,2,10,7,0,13,0.894,0.036,10.3,-0.03,stabil,naik
+5129,ban,2025-05-15,TALON,Global Esports,34,0.896,183.4,66.5,35.2,0.94,0.265,0.001,Sentinel,13,Pacific,Pacific,0,0.409,0.25,-0.159,0,0,1,83.0,1,10,7,1,12,0.943,0.047,22.4,0.07,stabil,naik
+5550,grubinho,2025-05-15,Movistar KOI,GIANTX,29,1.005,181.5,71.8,32.4,0.82,0.276,-0.04,Controller,4,EMEA,EMEA,0,0.25,0.308,0.058,0,0,0,0.0,3,10,7,1,68,0.955,-0.05,3.4,-0.07,stabil,turun
+7437,kellyS,2025-05-15,Global Esports,Team Secret,18,0.853,179.2,65.8,24.2,0.75,0.111,-0.005,Sentinel,5,Pacific,Pacific,0,0.25,0.417,0.167,0,0,0,0.0,3,10,7,3,32,0.951,0.098,24.0,0.14,naik,naik
+25081,yoman,2025-05-15,Gen.G,Global Esports,14,1.028,172.1,74.2,31.6,1.06,0.143,0.495,Initiator,3,Pacific,Pacific,0,0.742,0.25,-0.492,0,0,1,65.0,4,10,7,0,12,0.831,-0.197,-14.2,-0.2,turun,turun
+25025,Estrella,2025-04-05,Rex Regum Qeon,KIWOOM DRX,36,0.996,169.1,76.2,30.4,0.87,0.389,0.024,Controller,5,Pacific,Pacific,0,0.529,0.667,0.138,0,0,1,6.0,1,10,7,0,33,0.819,-0.177,-12.0,-0.15,turun,turun
+2173,MAGNUM,2025-03-21,Karmine Corp,BBL Esports,32,0.914,175.4,73.0,29.1,0.77,0.469,-0.043,Initiator,7,EMEA,EMEA,0,0.312,0.429,0.117,0,0,0,0.0,2,10,6,0,45,1.017,0.103,21.9,0.19,naik,naik
+1475,kamyk,2025-03-19,Team Liquid,Gentle Mates,31,1.035,197.0,75.0,26.5,1.15,0.387,-0.126,Initiator,6,EMEA,EMEA,0,0.5,0.357,-0.143,0,0,1,1.0,3,10,6,2,27,0.986,-0.049,2.1,-0.03,stabil,stabil
+3980,Governor,2025-03-19,TALON,Apeks,50,0.853,190.1,67.0,23.7,0.94,0.24,-0.021,Duelist,7,Pacific,EMEA,1,0.45,0.0,-0.45,0,0,1,26.0,2,10,6,0,12,0.644,-0.209,-44.9,-0.26,turun,turun
+881,yay,2024-12-20,BLEED,Evil Geniuses,20,0.812,184.8,67.4,25.2,0.79,0.25,-0.001,Duelist,6,Pacific,Americas,1,0.083,0.417,0.334,0,1,0,0.0,2,9,6,1,38,0.972,0.16,32.2,0.19,naik,naik
+8402,icy,2024-12-20,G2 Esports,Evil Geniuses,55,0.904,190.5,69.0,25.7,0.97,0.194,0.016,Duelist,5,Americas,Americas,0,0.636,0.417,-0.219,0,1,1,85.0,3,9,6,1,38,0.92,0.016,9.8,0.03,stabil,stabil
+4,crashies,2024-12-11,NRG,FNATIC,30,0.967,175.3,73.3,29.7,0.73,0.533,-0.019,Initiator,6,Americas,EMEA,1,0.462,0.655,0.193,0,1,1,64.0,0,9,6,0,93,1.032,0.065,7.3,0.05,naik,naik
+8673,heat,2024-12-09,KRÜ Esports,FURIA,51,1.057,196.7,74.1,33.1,0.79,0.392,-0.063,Initiator,6,Americas,Americas,0,0.429,0.25,-0.179,0,1,1,34.0,1,9,5,1,27,0.81,-0.247,-21.8,-0.27,turun,turun
+11,Zyppan,2024-12-04,Natus Vincere,Gentle Mates,37,0.992,215.3,70.5,30.8,0.96,0.108,-0.066,Duelist,6,EMEA,EMEA,0,0.467,0.25,-0.217,0,1,1,3.0,0,9,6,2,23,0.841,-0.151,-52.1,-0.2,turun,turun
+29867,hiro,2024-12-03,FNATIC,Natus Vincere,35,1.067,190.6,72.3,29.9,0.84,0.457,-0.103,Initiator,5,EMEA,EMEA,0,0.655,0.467,-0.188,0,1,1,91.0,3,9,6,1,49,1.05,-0.017,16.2,0.0,stabil,stabil
+309,paTiTek,2024-11-29,Team Heretics,Team Liquid,23,0.879,185.7,71.3,26.0,1.0,0.125,-0.034,Initiator,6,EMEA,EMEA,0,0.675,0.357,-0.318,0,1,1,173.0,2,9,6,1,92,0.945,0.066,-11.1,0.01,naik,naik
+8480,aspas,2024-11-27,LEVIATÁN,MIBR,74,1.271,249.8,75.5,29.2,1.58,0.341,-0.014,Duelist,5,Americas,Americas,0,0.633,0.267,-0.366,0,1,0,0.0,1,9,6,2,70,1.192,-0.079,-10.9,-0.02,turun,turun
+19691,tomaszy,2024-11-26,Karmine Corp,GIANTX,57,0.95,184.8,71.5,33.9,0.98,0.351,-0.022,Controller,7,EMEA,EMEA,0,0.478,0.25,-0.228,0,1,1,1.0,1,9,6,2,16,0.779,-0.171,-20.5,-0.19,turun,turun
+21610,runneR,2024-11-26,Team Vitality,GIANTX,61,0.941,202.6,70.0,20.3,1.04,0.311,-0.014,Sentinel,7,EMEA,EMEA,0,0.565,0.25,-0.315,0,1,1,50.0,1,9,6,4,18,0.879,-0.062,-30.3,-0.14,turun,turun
+727,saadhak,2024-11-09,LOUD,Karmine Corp,52,0.9,191.1,70.6,21.1,0.68,0.25,-0.011,Initiator,8,Americas,EMEA,1,0.45,0.478,0.028,0,1,0,0.0,0,9,7,1,41,0.898,-0.002,-15.7,-0.03,stabil,stabil
+2858,SUYGETSU,2024-11-09,Natus Vincere,Karmine Corp,37,1.012,184.9,72.2,33.6,1.04,0.432,-0.021,Sentinel,3,EMEA,EMEA,0,0.467,0.478,0.011,0,1,0,0.0,0,9,7,3,41,1.138,0.126,18.2,0.15,naik,naik
+16459,Elite,2024-11-09,BBL Esports,Karmine Corp,28,1.12,207.4,71.1,45.3,1.15,0.393,0.003,Sentinel,3,EMEA,EMEA,0,0.333,0.478,0.145,0,1,1,24.0,1,9,7,3,35,0.985,-0.135,-30.3,-0.22,turun,turun
+7603,Mazino,2024-11-06,LEVIATÁN,KRÜ Esports,74,1.018,205.6,73.9,27.9,0.85,0.244,0.029,Controller,8,Americas,Americas,0,0.633,0.429,-0.204,0,1,1,30.0,0,9,7,2,45,0.973,-0.045,-9.1,-0.07,stabil,stabil
+11600,Foxy9,2024-10-24,KIWOOM DRX,Gen.G,64,0.941,178.6,72.1,31.8,0.81,0.391,-0.042,Sentinel,9,Pacific,Pacific,0,0.625,0.744,0.119,0,1,0,0.0,0,9,7,4,59,1.018,0.077,15.0,0.14,naik,naik
+5022,Derke,2024-10-21,FNATIC,Team Vitality,69,1.08,236.5,71.0,26.4,1.05,0.293,0.071,Duelist,5,EMEA,EMEA,0,0.655,0.565,-0.09,0,1,0,0.0,0,9,6,2,49,1.079,-0.001,3.1,-0.06,stabil,stabil
+9780,Jamppi,2024-10-21,Team Liquid,BBL Esports,32,0.905,190.0,71.0,32.7,0.9,0.313,-0.036,Initiator,9,EMEA,EMEA,0,0.357,0.333,-0.024,0,1,0,0.0,0,9,6,0,56,0.993,0.088,-5.2,0.04,naik,naik
+8447,Less,2024-10-16,LOUD,Team Vitality,52,1.129,205.3,72.7,29.6,1.14,0.269,-0.056,Controller,4,Americas,EMEA,1,0.45,0.565,0.115,0,1,0,0.0,0,9,6,3,49,1.046,-0.083,-8.0,-0.09,turun,turun
+804,BuZz,2024-10-15,KIWOOM DRX,T1,64,1.065,237.8,71.4,23.2,1.08,0.313,-0.004,Duelist,4,Pacific,Pacific,0,0.625,0.421,-0.204,0,1,1,8.0,0,9,6,0,87,1.02,-0.045,-14.1,-0.05,stabil,stabil
+14681,kamo,2024-10-15,Movistar KOI,Team Liquid,35,0.96,224.9,68.0,27.5,1.06,0.171,0.03,Duelist,5,EMEA,EMEA,0,0.333,0.357,0.024,0,1,0,0.0,2,9,6,2,92,0.965,0.005,-13.3,0.05,stabil,stabil
+13039,Meteor,2024-10-12,Gen.G,T1,94,1.048,219.9,71.2,30.5,1.24,0.188,0.01,Sentinel,4,Pacific,Pacific,0,0.744,0.421,-0.323,0,1,1,5.0,0,9,7,1,87,1.001,-0.047,-2.6,-0.11,stabil,stabil
+26171,Demon1,2024-10-11,NRG,LEVIATÁN,20,0.981,208.2,71.0,34.8,1.06,0.2,-0.132,Duelist,4,Americas,Americas,0,0.462,0.633,0.171,0,1,1,2.0,2,9,7,0,18,0.984,0.003,-3.3,0.04,stabil,stabil
+3880,bang,2024-10-07,100 Thieves,Sentinels,47,1.076,203.9,75.6,34.3,1.03,0.25,0.002,Controller,2,Americas,Americas,0,0.522,0.645,0.123,0,1,1,4.0,0,9,6,3,84,1.037,-0.039,-10.7,-0.05,stabil,stabil
+3993,jawgemo,2024-10-07,Evil Geniuses,G2 Esports,30,0.968,225.9,66.1,23.3,1.14,0.133,0.032,Duelist,6,Americas,Americas,0,0.417,0.636,0.219,0,1,1,3.0,0,9,6,2,100,1.043,0.075,-3.3,0.12,naik,naik
+36245,N4RRATE,2024-10-07,Karmine Corp,Sentinels,57,1.171,235.7,75.8,26.9,1.39,0.368,-0.03,Initiator,9,EMEA,Americas,1,0.478,0.645,0.167,0,1,0,0.0,2,9,6,1,84,1.069,-0.102,-27.0,-0.14,turun,turun
+3021,Biank,2024-06-11,Guangzhou Huadu Bilibili Gaming,Trace Esports,11,0.909,187.0,70.1,20.7,0.76,0.077,-0.497,Initiator,7,China,China,0,0.45,0.556,0.106,0,0,0,0.0,1,8,6,0,23,0.843,-0.066,0.2,-0.07,turun,turun
+485,stax,2024-06-07,KIWOOM DRX,T1,48,0.949,171.9,70.8,29.8,0.71,0.292,0.007,Initiator,6,Pacific,Pacific,0,0.6,0.381,-0.219,0,0,0,0.0,0,8,5,1,73,0.996,0.047,4.8,0.09,stabil,naik
+8497,Monyet,2024-05-20,Paper Rex,Rex Regum Qeon,26,0.849,191.4,68.1,23.7,0.65,0.385,0.089,Duelist,3,Pacific,Pacific,0,0.742,0.4,-0.342,0,0,0,0.0,1,8,6,1,53,0.973,0.124,-0.7,0.14,naik,naik
+8673,heat,2024-03-25,MIBR,KRÜ Esports,17,0.925,204.6,65.2,25.8,0.84,0.118,-0.327,Duelist,2,Americas,Americas,0,0.4,0.278,-0.122,0,0,1,203.0,0,8,5,1,51,1.057,0.132,-7.9,0.11,naik,naik
+2168,trexx,2024-01-30,Movistar KOI,Team Vitality,33,1.162,234.8,73.6,18.4,0.92,0.382,-0.003,Initiator,6,EMEA,EMEA,0,0.286,0.385,0.099,0,0,0,0.0,0,8,4,0,55,1.15,-0.012,-16.8,-0.02,stabil,stabil
+1533,Derrek,2024-01-26,100 Thieves,Evil Geniuses,34,0.938,179.1,71.6,31.7,0.98,0.294,-0.036,Initiator,6,Americas,Americas,0,0.462,0.621,0.159,0,0,1,136.0,0,8,5,1,34,1.034,0.096,15.0,0.15,naik,naik
+619,C0M,2024-01-09,Evil Geniuses,LEVIATÁN,78,1.036,187.1,73.8,21.9,0.94,0.628,0.017,Initiator,7,Americas,Americas,0,0.621,0.444,-0.177,0,0,1,1.0,0,8,5,1,74,0.956,-0.08,-12.4,-0.12,turun,turun
+604,Boostio,2024-01-08,Evil Geniuses,100 Thieves,78,0.974,204.3,70.4,23.6,0.98,0.269,-0.026,Sentinel,5,Americas,Americas,0,0.621,0.462,-0.159,0,0,0,0.0,0,7,4,1,47,0.859,-0.115,-23.0,-0.12,turun,turun
+263,Marved,2023-12-23,Sentinels,NRG,22,0.944,183.6,70.5,28.6,0.83,0.273,-0.094,Controller,4,Americas,Americas,0,0.385,0.615,0.23,0,1,0,0.0,1,7,5,3,20,0.939,-0.005,7.2,0.0,stabil,stabil
+11225,Ethan,2023-12-23,Evil Geniuses,NRG,78,1.084,196.1,77.3,21.0,1.12,0.436,-0.012,Initiator,4,Americas,Americas,0,0.621,0.615,-0.006,0,1,0,0.0,0,7,5,3,30,1.045,-0.039,10.0,0.0,stabil,stabil
+26171,Demon1,2023-12-23,Evil Geniuses,NRG,71,1.16,226.0,72.0,37.1,1.41,0.366,0.049,Duelist,5,Americas,Americas,0,0.621,0.615,-0.006,0,1,0,0.0,1,7,5,3,20,0.981,-0.179,-17.8,-0.28,turun,turun
+5129,ban,2023-11-17,T1,TALON,46,0.894,182.7,69.4,26.2,1.04,0.319,-0.008,Controller,5,Pacific,Pacific,0,0.524,0.429,-0.095,0,1,1,66.0,0,7,7,4,45,0.923,0.029,10.9,0.06,stabil,stabil
+2489,Munchkin,2023-11-09,T1,Gen.G,51,1.052,209.6,69.0,23.1,0.84,0.442,-0.011,Sentinel,5,Pacific,Pacific,0,0.524,0.412,-0.112,0,1,1,58.0,0,7,6,1,94,1.047,-0.005,-20.0,-0.07,stabil,stabil
+7873,leaf,2023-10-25,Cloud9,G2 Esports,44,1.1,236.3,71.6,23.6,1.07,0.289,-0.061,Duelist,7,Americas,Americas,0,0.647,,,1,1,1,40.0,0,7,7,2,68,1.061,-0.039,-17.5,-0.04,stabil,stabil
+8872,mazin,2023-10-15,FURIA,MIBR,36,0.914,170.1,70.1,28.4,0.66,0.459,-0.015,Initiator,5,Americas,Americas,0,0.4,0.273,-0.127,0,1,1,46.0,0,7,6,1,33,0.802,-0.112,-16.5,-0.19,turun,turun
+573,cNed,2023-10-13,Natus Vincere,FUT Esports,58,1.065,225.5,71.9,26.1,1.06,0.203,-0.023,Duelist,7,EMEA,EMEA,0,0.56,0.5,-0.06,0,1,1,2.0,0,7,6,2,47,1.085,0.02,1.6,-0.03,stabil,stabil
+24007,Shyy,2023-10-13,LEVIATÁN,KRÜ Esports,47,1.013,191.4,72.0,22.0,1.56,0.234,-0.029,Sentinel,2,Americas,Americas,0,0.444,0.294,-0.15,0,1,1,4.0,0,7,6,2,56,1.047,0.034,6.4,0.08,stabil,naik
+98,ardiis,2023-10-11,NRG,Natus Vincere,64,1.04,217.7,72.9,19.5,1.34,0.242,-0.004,Duelist,6,Americas,EMEA,1,0.615,0.56,-0.055,0,1,0,0.0,0,7,6,2,37,1.039,-0.001,-5.7,-0.04,stabil,stabil
+8480,aspas,2023-10-11,LOUD,LEVIATÁN,76,1.182,238.4,75.6,25.7,1.53,0.382,-0.009,Duelist,3,Americas,Americas,0,0.741,0.444,-0.297,0,1,1,30.0,0,7,6,2,74,1.271,0.089,11.4,0.07,naik,naik
+312,Sayf,2023-09-29,Team Liquid,Team Vitality,48,1.186,243.1,73.4,23.8,1.25,0.347,-0.072,Duelist,6,EMEA,EMEA,0,0.55,0.385,-0.165,0,1,0,0.0,0,7,6,2,61,1.127,-0.059,-17.7,-0.06,turun,turun
+9196,t3xture,2023-09-26,Global Esports,Gen.G,25,1.071,218.8,71.9,28.8,1.23,0.36,0.074,Duelist,5,Pacific,Pacific,0,0.273,0.412,0.139,0,1,1,13.0,0,7,6,3,94,1.124,0.053,17.9,0.09,naik,naik
+8497,Monyet,2023-09-16,Global Esports,Paper Rex,26,1.138,219.1,74.2,27.3,1.29,0.5,0.084,Controller,4,Pacific,Pacific,0,0.273,0.75,0.477,0,1,1,1.0,0,7,6,2,26,0.849,-0.289,-27.7,-0.3,turun,turun
+252,d3ffo,2023-04-19,M3 Champions,Gank Gaming,21,0.838,176.5,68.5,27.7,0.72,0.286,-0.054,Duelist,6,EMEA,China,1,0.538,,,1,0,1,,0,6,6,0,13,0.818,-0.02,-10.2,0.04,stabil,stabil
+263,Marved,2023-03-13,OpTic Gaming,Sentinels,100,1.064,206.8,73.9,30.2,1.19,0.47,-0.028,Controller,8,Americas,Americas,0,0.714,0.083,-0.631,0,0,1,,0,6,5,0,22,0.944,-0.12,-23.2,-0.16,turun,turun
+4056,Sylvan,2023-03-09,World Game Star,Gen.G,41,1.106,213.8,72.2,28.2,0.83,0.39,0.003,Controller,4,Pacific,Pacific,0,0.5,0.444,-0.056,0,0,1,,0,6,5,1,27,0.996,-0.11,-23.0,-0.17,turun,turun
+4827,GodDead,2023-03-09,Incheon On Sla2ers,Gen.G,52,0.931,200.0,69.5,22.9,0.87,0.192,0.033,Initiator,8,Pacific,Pacific,0,0.571,0.444,-0.127,0,0,1,,0,6,5,3,41,0.917,-0.014,-24.9,-0.12,stabil,stabil
+565,starxo,2023-01-04,Acend,Movistar KOI,37,0.929,190.1,66.7,22.6,0.99,0.189,-0.023,Duelist,10,EMEA,EMEA,0,0.429,,,1,0,1,2.0,0,5,4,1,33,0.933,0.004,-7.7,-0.06,stabil,stabil
